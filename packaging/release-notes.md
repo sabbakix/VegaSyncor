@@ -64,10 +64,11 @@ The language (English / Italian) can be switched with the `EN|IT` selector next 
   - on chosen days of the week;
   - with a cron expression, or manual only.
 - **Dry run** with a detailed list of the changes.
-- **Safety block**: a mirror with an empty source is stopped so the backup is not wiped.
+- **Safety block**: a mirror whose source has no files (empty folders do not count) is stopped so the backup is not wiped.
 - Incremental copy with `rsync`, bandwidth limit, exclusions, history and log of every run.
 - Optional **content comparison (checksum)** per job, to catch changes that keep the same size and date.
 - **Off-site copy to OneDrive** (Personal or Microsoft 365) with optional client-side encryption: sign in from the TUI, no Azure setup. OneDrive can also be the source, to restore (and decrypt) an off-site copy.
+- **Off-site copy to S3** (Amazon S3 and S3-compatible services: Backblaze B2, Wasabi, Cloudflare R2, MinIO...) with the same modes, archive, dry run and optional client-side encryption. An S3 bucket can also be the source, to restore. The bucket must already exist.
 - **Log folder** per job: a copy of every run log saved on the server or a share, older logs zipped by month.
 - **Run log filters and search**: show only changes, new, updated, deleted or **moved** files (a move is shown as one compact row, e.g. `{2026/02 -> Archive/2026-02}/Invoice.pdf`), and search the rows as you type.
 - **Firewall tab**: open ports and active connections, plus a lockdown (incoming only SSH from the admin hosts, outgoing only SMB to the backed-up hosts) with automatic rollback if a change is not confirmed.
