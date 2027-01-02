@@ -212,6 +212,7 @@ p { margin: 0 0 12px; }
   background: var(--bg-alt); border: 1px solid var(--border); border-radius: 10px;
 }
 .card pre code { flex: 1; overflow-x: auto; white-space: nowrap; font-size: .84rem; }
+.card pre.term{display:block}
 .note {
   margin-top: 20px !important; padding: 14px 16px; border-radius: 10px; font-size: .94rem;
   color: var(--text) !important; background: rgba(245, 184, 61, .08); border: 1px solid rgba(245, 184, 61, .35);
