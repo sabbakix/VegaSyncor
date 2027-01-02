@@ -207,7 +207,7 @@ p { margin: 0 0 12px; }
 .card h3:first-child { margin-top: 0; }
 .card > p { color: var(--muted); }
 .card pre {
-  display: flex; align-items: center; gap: 12px;
+  display: block; align-items: center; gap: 12px;
   margin: 0 0 8px; padding: 10px 10px 10px 16px;
   background: var(--bg-alt); border: 1px solid var(--border); border-radius: 10px;
 }
